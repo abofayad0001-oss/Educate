@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>EduCore | المنح الدراسية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="منصة EduCore للمنح الدراسية حول العالم">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="header">
+  <div class="logo">Edu<span>Core</span></div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#scholarships">المنح</a>
+    <a href="#apply">التقديم</a>
+  </nav>
+</header>
+
+<!-- ===== Hero ===== -->
+<section id="home" class="hero">
+  <h1>بوابتك للمنح الدراسية حول العالم</h1>
+  <p>بكالوريوس – ماجستير – دكتوراه | تمويل كامل وجزئي</p>
+  <button onclick="scrollToSection('scholarships')">تصفح المنح</button>
+</section>
+
+<!-- ===== Scholarships ===== -->
+<section id="scholarships" class="section">
+  <h2>المنح المتاحة</h2>
+
+  <div class="filters">
+    <input type="text" id="search" placeholder="ابحث عن منحة">
+    <select id="country">
+      <option value="all">كل الدول</option>
+      <option value="تركيا">تركيا</option>
+      <option value="روسيا">روسيا</option>
+      <option value="الصين">الصين</option>
+      <option value="قطر">قطر</option>
+      <option value="رومانيا">رومانيا</option>
+    </select>
+    <select id="degree">
+      <option value="all">كل الدرجات</option>
+      <option value="بكالوريوس">بكالوريوس</option>
+      <option value="ماجستير">ماجستير</option>
+      <option value="دكتوراه">دكتوراه</option>
+    </select>
+  </div>
+
+  <div id="cards" class="cards"></div>
+</section>
+
+<!-- ===== Application Form ===== -->
+<section id="apply" class="section form-section">
+  <h2>سجّل بياناتك</h2>
+  <form id="applyForm">
+    <input type="text" id="name" placeholder="الاسم الكامل" required>
+    <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+    <input type="email" id="email" placeholder="البريد الإلكتروني">
+    
+    <select id="desiredScholarship" required>
+      <option value="">المنحة المطلوبة</option>
+    </select>
+
+    <textarea id="notes" placeholder="ملاحظات إضافية"></textarea>
+    <button type="submit">إرسال عبر واتساب</button>
+  </form>
+</section>
+
+<!-- ===== Modal ===== -->
+<div id="modal" class="modal">
+  <div class="modal-content" id="modalContent"></div>
+</div>
+
+<footer class="footer">
+  <p>© 2025 EduCore – جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
+
